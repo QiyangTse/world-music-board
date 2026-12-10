@@ -1,5 +1,5 @@
-const CACHE = "music-charts-v4";
-const SHELL = ["./music-charts-mobile.html", "./manifest.json", "./icon-192.png", "./icon-512.png"];
+const CACHE = "music-charts-v5";
+const SHELL = ["./music-charts-mobile.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL)).then(() => self.skipWaiting()));
