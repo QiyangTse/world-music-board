@@ -1,0 +1,2031 @@
+{
+  "source": "内置示例（--demo，未联网）",
+  "demo": true,
+  "generatedAt": "2026-12-10T04:45:30.222Z",
+  "regions": {
+    "chinese": {
+      "playlistId": "37i9dQZEVXbMnZEatlMSiu",
+      "name": "Spotify 华语流行 Top 50",
+      "tracks": [
+        {
+          "rank": 1,
+          "trend": "same",
+          "delta": "—",
+          "title": "如果可以",
+          "artist": "韦礼安",
+          "album": "如果可以 - Single",
+          "duration": "4:34",
+          "color": "#6c5ce7"
+        },
+        {
+          "rank": 2,
+          "trend": "up",
+          "delta": "+1",
+          "title": "跳楼机",
+          "artist": "LBI利比",
+          "album": "跳楼机 - Single",
+          "duration": "3:22",
+          "color": "#e17055"
+        },
+        {
+          "rank": 3,
+          "trend": "down",
+          "delta": "-1",
+          "title": "晴天",
+          "artist": "周杰伦",
+          "album": "叶惠美",
+          "duration": "4:29",
+          "color": "#0984e3"
+        },
+        {
+          "rank": 4,
+          "trend": "same",
+          "delta": "—",
+          "title": "爱人错过",
+          "artist": "告五人",
+          "album": "带我去找夜生活",
+          "duration": "4:52",
+          "color": "#00b894"
+        },
+        {
+          "rank": 5,
+          "trend": "up",
+          "delta": "+2",
+          "title": "我想念",
+          "artist": "汪苏泷",
+          "album": "我想念 - Single",
+          "duration": "3:45",
+          "color": "#fd79a8"
+        },
+        {
+          "rank": 6,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "字字句句",
+          "artist": "卢卢快闭嘴",
+          "album": "字字句句",
+          "duration": "3:18",
+          "color": "#fdcb6e"
+        },
+        {
+          "rank": 7,
+          "trend": "down",
+          "delta": "-2",
+          "title": "嘉宾",
+          "artist": "张远",
+          "album": "嘉宾 - Single",
+          "duration": "4:28",
+          "color": "#636e72"
+        },
+        {
+          "rank": 8,
+          "trend": "up",
+          "delta": "+1",
+          "title": "从前说",
+          "artist": "小阿七",
+          "album": "从前说 - Single",
+          "duration": "3:58",
+          "color": "#fa243c"
+        },
+        {
+          "rank": 9,
+          "trend": "same",
+          "delta": "—",
+          "title": "飞鸟和蝉",
+          "artist": "任然",
+          "album": "飞鸟和蝉",
+          "duration": "4:56",
+          "color": "#00cec9"
+        },
+        {
+          "rank": 10,
+          "trend": "up",
+          "delta": "+3",
+          "title": "大眠",
+          "artist": "王心凌",
+          "album": "CYNDILOVES2SING",
+          "duration": "3:58",
+          "color": "#e84393"
+        },
+        {
+          "rank": 11,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "如果可以 #11",
+          "artist": "韦礼安",
+          "album": "如果可以 - Single · 第11辑",
+          "duration": "4:01",
+          "color": "#0984e3"
+        },
+        {
+          "rank": 12,
+          "trend": "up",
+          "delta": "+1",
+          "title": "跳楼机 #12",
+          "artist": "LBI利比",
+          "album": "跳楼机 - Single · 第12辑",
+          "duration": "2:12",
+          "color": "#6c5ce7"
+        },
+        {
+          "rank": 13,
+          "trend": "down",
+          "delta": "-2",
+          "title": "晴天 #13",
+          "artist": "周杰伦",
+          "album": "叶惠美 · 第13辑",
+          "duration": "3:23",
+          "color": "#00b894"
+        },
+        {
+          "rank": 14,
+          "trend": "same",
+          "delta": "—",
+          "title": "爱人错过 #14",
+          "artist": "告五人",
+          "album": "带我去找夜生活 · 第14辑",
+          "duration": "4:34",
+          "color": "#fdcb6e"
+        },
+        {
+          "rank": 15,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "我想念 #15",
+          "artist": "汪苏泷",
+          "album": "我想念 - Single · 第15辑",
+          "duration": "2:45",
+          "color": "#e17055"
+        },
+        {
+          "rank": 16,
+          "trend": "up",
+          "delta": "+1",
+          "title": "字字句句 #16",
+          "artist": "卢卢快闭嘴",
+          "album": "字字句句 · 第16辑",
+          "duration": "3:56",
+          "color": "#e84393"
+        },
+        {
+          "rank": 17,
+          "trend": "down",
+          "delta": "-3",
+          "title": "嘉宾 #17",
+          "artist": "张远",
+          "album": "嘉宾 - Single · 第17辑",
+          "duration": "4:07",
+          "color": "#00cec9"
+        },
+        {
+          "rank": 18,
+          "trend": "same",
+          "delta": "—",
+          "title": "从前说 #18",
+          "artist": "小阿七",
+          "album": "从前说 - Single · 第18辑",
+          "duration": "2:18",
+          "color": "#2ecc71"
+        },
+        {
+          "rank": 19,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "飞鸟和蝉 #19",
+          "artist": "任然",
+          "album": "飞鸟和蝉 · 第19辑",
+          "duration": "3:29",
+          "color": "#2d3436"
+        },
+        {
+          "rank": 20,
+          "trend": "up",
+          "delta": "+1",
+          "title": "大眠 #20",
+          "artist": "王心凌",
+          "album": "CYNDILOVES2SING · 第20辑",
+          "duration": "4:40",
+          "color": "#fa243c"
+        },
+        {
+          "rank": 21,
+          "trend": "down",
+          "delta": "-1",
+          "title": "如果可以 #21",
+          "artist": "韦礼安",
+          "album": "如果可以 - Single · 第21辑",
+          "duration": "2:51",
+          "color": "#0984e3"
+        },
+        {
+          "rank": 22,
+          "trend": "same",
+          "delta": "—",
+          "title": "跳楼机 #22",
+          "artist": "LBI利比",
+          "album": "跳楼机 - Single · 第22辑",
+          "duration": "3:02",
+          "color": "#6c5ce7"
+        },
+        {
+          "rank": 23,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "晴天 #23",
+          "artist": "周杰伦",
+          "album": "叶惠美 · 第23辑",
+          "duration": "4:13",
+          "color": "#00b894"
+        },
+        {
+          "rank": 24,
+          "trend": "up",
+          "delta": "+1",
+          "title": "爱人错过 #24",
+          "artist": "告五人",
+          "album": "带我去找夜生活 · 第24辑",
+          "duration": "2:24",
+          "color": "#fdcb6e"
+        },
+        {
+          "rank": 25,
+          "trend": "down",
+          "delta": "-2",
+          "title": "我想念 #25",
+          "artist": "汪苏泷",
+          "album": "我想念 - Single · 第25辑",
+          "duration": "3:35",
+          "color": "#e17055"
+        },
+        {
+          "rank": 26,
+          "trend": "same",
+          "delta": "—",
+          "title": "字字句句 #26",
+          "artist": "卢卢快闭嘴",
+          "album": "字字句句 · 第26辑",
+          "duration": "4:46",
+          "color": "#e84393"
+        },
+        {
+          "rank": 27,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "嘉宾 #27",
+          "artist": "张远",
+          "album": "嘉宾 - Single · 第27辑",
+          "duration": "2:57",
+          "color": "#00cec9"
+        },
+        {
+          "rank": 28,
+          "trend": "up",
+          "delta": "+1",
+          "title": "从前说 #28",
+          "artist": "小阿七",
+          "album": "从前说 - Single · 第28辑",
+          "duration": "3:08",
+          "color": "#2ecc71"
+        },
+        {
+          "rank": 29,
+          "trend": "down",
+          "delta": "-3",
+          "title": "飞鸟和蝉 #29",
+          "artist": "任然",
+          "album": "飞鸟和蝉 · 第29辑",
+          "duration": "4:19",
+          "color": "#2d3436"
+        },
+        {
+          "rank": 30,
+          "trend": "same",
+          "delta": "—",
+          "title": "大眠 #30",
+          "artist": "王心凌",
+          "album": "CYNDILOVES2SING · 第30辑",
+          "duration": "2:30",
+          "color": "#fa243c"
+        },
+        {
+          "rank": 31,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "如果可以 #31",
+          "artist": "韦礼安",
+          "album": "如果可以 - Single · 第31辑",
+          "duration": "3:41",
+          "color": "#0984e3"
+        },
+        {
+          "rank": 32,
+          "trend": "up",
+          "delta": "+1",
+          "title": "跳楼机 #32",
+          "artist": "LBI利比",
+          "album": "跳楼机 - Single · 第32辑",
+          "duration": "4:52",
+          "color": "#6c5ce7"
+        },
+        {
+          "rank": 33,
+          "trend": "down",
+          "delta": "-1",
+          "title": "晴天 #33",
+          "artist": "周杰伦",
+          "album": "叶惠美 · 第33辑",
+          "duration": "2:03",
+          "color": "#00b894"
+        },
+        {
+          "rank": 34,
+          "trend": "same",
+          "delta": "—",
+          "title": "爱人错过 #34",
+          "artist": "告五人",
+          "album": "带我去找夜生活 · 第34辑",
+          "duration": "3:14",
+          "color": "#fdcb6e"
+        },
+        {
+          "rank": 35,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "我想念 #35",
+          "artist": "汪苏泷",
+          "album": "我想念 - Single · 第35辑",
+          "duration": "4:25",
+          "color": "#e17055"
+        },
+        {
+          "rank": 36,
+          "trend": "up",
+          "delta": "+1",
+          "title": "字字句句 #36",
+          "artist": "卢卢快闭嘴",
+          "album": "字字句句 · 第36辑",
+          "duration": "2:36",
+          "color": "#e84393"
+        },
+        {
+          "rank": 37,
+          "trend": "down",
+          "delta": "-2",
+          "title": "嘉宾 #37",
+          "artist": "张远",
+          "album": "嘉宾 - Single · 第37辑",
+          "duration": "3:47",
+          "color": "#00cec9"
+        },
+        {
+          "rank": 38,
+          "trend": "same",
+          "delta": "—",
+          "title": "从前说 #38",
+          "artist": "小阿七",
+          "album": "从前说 - Single · 第38辑",
+          "duration": "4:58",
+          "color": "#2ecc71"
+        },
+        {
+          "rank": 39,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "飞鸟和蝉 #39",
+          "artist": "任然",
+          "album": "飞鸟和蝉 · 第39辑",
+          "duration": "2:09",
+          "color": "#2d3436"
+        },
+        {
+          "rank": 40,
+          "trend": "up",
+          "delta": "+1",
+          "title": "大眠 #40",
+          "artist": "王心凌",
+          "album": "CYNDILOVES2SING · 第40辑",
+          "duration": "3:20",
+          "color": "#fa243c"
+        },
+        {
+          "rank": 41,
+          "trend": "down",
+          "delta": "-3",
+          "title": "如果可以 #41",
+          "artist": "韦礼安",
+          "album": "如果可以 - Single · 第41辑",
+          "duration": "4:31",
+          "color": "#0984e3"
+        },
+        {
+          "rank": 42,
+          "trend": "same",
+          "delta": "—",
+          "title": "跳楼机 #42",
+          "artist": "LBI利比",
+          "album": "跳楼机 - Single · 第42辑",
+          "duration": "2:42",
+          "color": "#6c5ce7"
+        },
+        {
+          "rank": 43,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "晴天 #43",
+          "artist": "周杰伦",
+          "album": "叶惠美 · 第43辑",
+          "duration": "3:53",
+          "color": "#00b894"
+        },
+        {
+          "rank": 44,
+          "trend": "up",
+          "delta": "+1",
+          "title": "爱人错过 #44",
+          "artist": "告五人",
+          "album": "带我去找夜生活 · 第44辑",
+          "duration": "4:04",
+          "color": "#fdcb6e"
+        },
+        {
+          "rank": 45,
+          "trend": "down",
+          "delta": "-1",
+          "title": "我想念 #45",
+          "artist": "汪苏泷",
+          "album": "我想念 - Single · 第45辑",
+          "duration": "2:15",
+          "color": "#e17055"
+        },
+        {
+          "rank": 46,
+          "trend": "same",
+          "delta": "—",
+          "title": "字字句句 #46",
+          "artist": "卢卢快闭嘴",
+          "album": "字字句句 · 第46辑",
+          "duration": "3:26",
+          "color": "#e84393"
+        },
+        {
+          "rank": 47,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "嘉宾 #47",
+          "artist": "张远",
+          "album": "嘉宾 - Single · 第47辑",
+          "duration": "4:37",
+          "color": "#00cec9"
+        },
+        {
+          "rank": 48,
+          "trend": "up",
+          "delta": "+1",
+          "title": "从前说 #48",
+          "artist": "小阿七",
+          "album": "从前说 - Single · 第48辑",
+          "duration": "2:48",
+          "color": "#2ecc71"
+        },
+        {
+          "rank": 49,
+          "trend": "down",
+          "delta": "-2",
+          "title": "飞鸟和蝉 #49",
+          "artist": "任然",
+          "album": "飞鸟和蝉 · 第49辑",
+          "duration": "3:59",
+          "color": "#2d3436"
+        },
+        {
+          "rank": 50,
+          "trend": "same",
+          "delta": "—",
+          "title": "大眠 #50",
+          "artist": "王心凌",
+          "album": "CYNDILOVES2SING · 第50辑",
+          "duration": "4:10",
+          "color": "#fa243c"
+        }
+      ]
+    },
+    "japan": {
+      "playlistId": "37i9dQZEVXbKXQ4mDTEBXq",
+      "name": "Spotify 日本 Top 50",
+      "tracks": [
+        {
+          "rank": 1,
+          "trend": "same",
+          "delta": "—",
+          "title": "オトノケ",
+          "artist": "Creepy Nuts",
+          "album": "オトノケ",
+          "duration": "3:05",
+          "color": "#6c5ce7"
+        },
+        {
+          "rank": 2,
+          "trend": "up",
+          "delta": "+1",
+          "title": "ライラック",
+          "artist": "Mrs. GREEN APPLE",
+          "album": "ライラック",
+          "duration": "4:51",
+          "color": "#2ecc71"
+        },
+        {
+          "rank": 3,
+          "trend": "down",
+          "delta": "-1",
+          "title": "APT.",
+          "artist": "ROSÉ & Bruno Mars",
+          "album": "rosie",
+          "duration": "2:49",
+          "color": "#e84393"
+        },
+        {
+          "rank": 4,
+          "trend": "up",
+          "delta": "+2",
+          "title": "Bling-Bang-Bang-Born",
+          "artist": "Creepy Nuts",
+          "album": "二度寝",
+          "duration": "2:48",
+          "color": "#e74c3c"
+        },
+        {
+          "rank": 5,
+          "trend": "same",
+          "delta": "—",
+          "title": "晩餐歌",
+          "artist": "tuki.",
+          "album": "晩餐歌",
+          "duration": "3:41",
+          "color": "#0984e3"
+        },
+        {
+          "rank": 6,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "はいよろこんで",
+          "artist": "こっちのけんと",
+          "album": "はいよろこんで",
+          "duration": "2:39",
+          "color": "#fdcb6e"
+        },
+        {
+          "rank": 7,
+          "trend": "down",
+          "delta": "-2",
+          "title": "怪獣の花唄",
+          "artist": "Vaundy",
+          "album": "strobo",
+          "duration": "3:44",
+          "color": "#e17055"
+        },
+        {
+          "rank": 8,
+          "trend": "up",
+          "delta": "+1",
+          "title": "Subtitle",
+          "artist": "Official髭男dism",
+          "album": "Subtitle",
+          "duration": "5:05",
+          "color": "#00b894"
+        },
+        {
+          "rank": 9,
+          "trend": "same",
+          "delta": "—",
+          "title": "唱",
+          "artist": "Ado",
+          "album": "唱",
+          "duration": "3:12",
+          "color": "#fa243c"
+        },
+        {
+          "rank": 10,
+          "trend": "up",
+          "delta": "+4",
+          "title": "青と夏",
+          "artist": "Mrs. GREEN APPLE",
+          "album": "青と夏",
+          "duration": "4:32",
+          "color": "#00cec9"
+        },
+        {
+          "rank": 11,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "オトノケ #11",
+          "artist": "Creepy Nuts",
+          "album": "オトノケ · 第11辑",
+          "duration": "4:01",
+          "color": "#0984e3"
+        },
+        {
+          "rank": 12,
+          "trend": "up",
+          "delta": "+1",
+          "title": "ライラック #12",
+          "artist": "Mrs. GREEN APPLE",
+          "album": "ライラック · 第12辑",
+          "duration": "2:12",
+          "color": "#6c5ce7"
+        },
+        {
+          "rank": 13,
+          "trend": "down",
+          "delta": "-2",
+          "title": "APT. #13",
+          "artist": "ROSÉ & Bruno Mars",
+          "album": "rosie · 第13辑",
+          "duration": "3:23",
+          "color": "#00b894"
+        },
+        {
+          "rank": 14,
+          "trend": "same",
+          "delta": "—",
+          "title": "Bling-Bang-Bang-Born #14",
+          "artist": "Creepy Nuts",
+          "album": "二度寝 · 第14辑",
+          "duration": "4:34",
+          "color": "#fdcb6e"
+        },
+        {
+          "rank": 15,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "晩餐歌 #15",
+          "artist": "tuki.",
+          "album": "晩餐歌 · 第15辑",
+          "duration": "2:45",
+          "color": "#e17055"
+        },
+        {
+          "rank": 16,
+          "trend": "up",
+          "delta": "+1",
+          "title": "はいよろこんで #16",
+          "artist": "こっちのけんと",
+          "album": "はいよろこんで · 第16辑",
+          "duration": "3:56",
+          "color": "#e84393"
+        },
+        {
+          "rank": 17,
+          "trend": "down",
+          "delta": "-3",
+          "title": "怪獣の花唄 #17",
+          "artist": "Vaundy",
+          "album": "strobo · 第17辑",
+          "duration": "4:07",
+          "color": "#00cec9"
+        },
+        {
+          "rank": 18,
+          "trend": "same",
+          "delta": "—",
+          "title": "Subtitle #18",
+          "artist": "Official髭男dism",
+          "album": "Subtitle · 第18辑",
+          "duration": "2:18",
+          "color": "#2ecc71"
+        },
+        {
+          "rank": 19,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "唱 #19",
+          "artist": "Ado",
+          "album": "唱 · 第19辑",
+          "duration": "3:29",
+          "color": "#2d3436"
+        },
+        {
+          "rank": 20,
+          "trend": "up",
+          "delta": "+1",
+          "title": "青と夏 #20",
+          "artist": "Mrs. GREEN APPLE",
+          "album": "青と夏 · 第20辑",
+          "duration": "4:40",
+          "color": "#fa243c"
+        },
+        {
+          "rank": 21,
+          "trend": "down",
+          "delta": "-1",
+          "title": "オトノケ #21",
+          "artist": "Creepy Nuts",
+          "album": "オトノケ · 第21辑",
+          "duration": "2:51",
+          "color": "#0984e3"
+        },
+        {
+          "rank": 22,
+          "trend": "same",
+          "delta": "—",
+          "title": "ライラック #22",
+          "artist": "Mrs. GREEN APPLE",
+          "album": "ライラック · 第22辑",
+          "duration": "3:02",
+          "color": "#6c5ce7"
+        },
+        {
+          "rank": 23,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "APT. #23",
+          "artist": "ROSÉ & Bruno Mars",
+          "album": "rosie · 第23辑",
+          "duration": "4:13",
+          "color": "#00b894"
+        },
+        {
+          "rank": 24,
+          "trend": "up",
+          "delta": "+1",
+          "title": "Bling-Bang-Bang-Born #24",
+          "artist": "Creepy Nuts",
+          "album": "二度寝 · 第24辑",
+          "duration": "2:24",
+          "color": "#fdcb6e"
+        },
+        {
+          "rank": 25,
+          "trend": "down",
+          "delta": "-2",
+          "title": "晩餐歌 #25",
+          "artist": "tuki.",
+          "album": "晩餐歌 · 第25辑",
+          "duration": "3:35",
+          "color": "#e17055"
+        },
+        {
+          "rank": 26,
+          "trend": "same",
+          "delta": "—",
+          "title": "はいよろこんで #26",
+          "artist": "こっちのけんと",
+          "album": "はいよろこんで · 第26辑",
+          "duration": "4:46",
+          "color": "#e84393"
+        },
+        {
+          "rank": 27,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "怪獣の花唄 #27",
+          "artist": "Vaundy",
+          "album": "strobo · 第27辑",
+          "duration": "2:57",
+          "color": "#00cec9"
+        },
+        {
+          "rank": 28,
+          "trend": "up",
+          "delta": "+1",
+          "title": "Subtitle #28",
+          "artist": "Official髭男dism",
+          "album": "Subtitle · 第28辑",
+          "duration": "3:08",
+          "color": "#2ecc71"
+        },
+        {
+          "rank": 29,
+          "trend": "down",
+          "delta": "-3",
+          "title": "唱 #29",
+          "artist": "Ado",
+          "album": "唱 · 第29辑",
+          "duration": "4:19",
+          "color": "#2d3436"
+        },
+        {
+          "rank": 30,
+          "trend": "same",
+          "delta": "—",
+          "title": "青と夏 #30",
+          "artist": "Mrs. GREEN APPLE",
+          "album": "青と夏 · 第30辑",
+          "duration": "2:30",
+          "color": "#fa243c"
+        },
+        {
+          "rank": 31,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "オトノケ #31",
+          "artist": "Creepy Nuts",
+          "album": "オトノケ · 第31辑",
+          "duration": "3:41",
+          "color": "#0984e3"
+        },
+        {
+          "rank": 32,
+          "trend": "up",
+          "delta": "+1",
+          "title": "ライラック #32",
+          "artist": "Mrs. GREEN APPLE",
+          "album": "ライラック · 第32辑",
+          "duration": "4:52",
+          "color": "#6c5ce7"
+        },
+        {
+          "rank": 33,
+          "trend": "down",
+          "delta": "-1",
+          "title": "APT. #33",
+          "artist": "ROSÉ & Bruno Mars",
+          "album": "rosie · 第33辑",
+          "duration": "2:03",
+          "color": "#00b894"
+        },
+        {
+          "rank": 34,
+          "trend": "same",
+          "delta": "—",
+          "title": "Bling-Bang-Bang-Born #34",
+          "artist": "Creepy Nuts",
+          "album": "二度寝 · 第34辑",
+          "duration": "3:14",
+          "color": "#fdcb6e"
+        },
+        {
+          "rank": 35,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "晩餐歌 #35",
+          "artist": "tuki.",
+          "album": "晩餐歌 · 第35辑",
+          "duration": "4:25",
+          "color": "#e17055"
+        },
+        {
+          "rank": 36,
+          "trend": "up",
+          "delta": "+1",
+          "title": "はいよろこんで #36",
+          "artist": "こっちのけんと",
+          "album": "はいよろこんで · 第36辑",
+          "duration": "2:36",
+          "color": "#e84393"
+        },
+        {
+          "rank": 37,
+          "trend": "down",
+          "delta": "-2",
+          "title": "怪獣の花唄 #37",
+          "artist": "Vaundy",
+          "album": "strobo · 第37辑",
+          "duration": "3:47",
+          "color": "#00cec9"
+        },
+        {
+          "rank": 38,
+          "trend": "same",
+          "delta": "—",
+          "title": "Subtitle #38",
+          "artist": "Official髭男dism",
+          "album": "Subtitle · 第38辑",
+          "duration": "4:58",
+          "color": "#2ecc71"
+        },
+        {
+          "rank": 39,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "唱 #39",
+          "artist": "Ado",
+          "album": "唱 · 第39辑",
+          "duration": "2:09",
+          "color": "#2d3436"
+        },
+        {
+          "rank": 40,
+          "trend": "up",
+          "delta": "+1",
+          "title": "青と夏 #40",
+          "artist": "Mrs. GREEN APPLE",
+          "album": "青と夏 · 第40辑",
+          "duration": "3:20",
+          "color": "#fa243c"
+        },
+        {
+          "rank": 41,
+          "trend": "down",
+          "delta": "-3",
+          "title": "オトノケ #41",
+          "artist": "Creepy Nuts",
+          "album": "オトノケ · 第41辑",
+          "duration": "4:31",
+          "color": "#0984e3"
+        },
+        {
+          "rank": 42,
+          "trend": "same",
+          "delta": "—",
+          "title": "ライラック #42",
+          "artist": "Mrs. GREEN APPLE",
+          "album": "ライラック · 第42辑",
+          "duration": "2:42",
+          "color": "#6c5ce7"
+        },
+        {
+          "rank": 43,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "APT. #43",
+          "artist": "ROSÉ & Bruno Mars",
+          "album": "rosie · 第43辑",
+          "duration": "3:53",
+          "color": "#00b894"
+        },
+        {
+          "rank": 44,
+          "trend": "up",
+          "delta": "+1",
+          "title": "Bling-Bang-Bang-Born #44",
+          "artist": "Creepy Nuts",
+          "album": "二度寝 · 第44辑",
+          "duration": "4:04",
+          "color": "#fdcb6e"
+        },
+        {
+          "rank": 45,
+          "trend": "down",
+          "delta": "-1",
+          "title": "晩餐歌 #45",
+          "artist": "tuki.",
+          "album": "晩餐歌 · 第45辑",
+          "duration": "2:15",
+          "color": "#e17055"
+        },
+        {
+          "rank": 46,
+          "trend": "same",
+          "delta": "—",
+          "title": "はいよろこんで #46",
+          "artist": "こっちのけんと",
+          "album": "はいよろこんで · 第46辑",
+          "duration": "3:26",
+          "color": "#e84393"
+        },
+        {
+          "rank": 47,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "怪獣の花唄 #47",
+          "artist": "Vaundy",
+          "album": "strobo · 第47辑",
+          "duration": "4:37",
+          "color": "#00cec9"
+        },
+        {
+          "rank": 48,
+          "trend": "up",
+          "delta": "+1",
+          "title": "Subtitle #48",
+          "artist": "Official髭男dism",
+          "album": "Subtitle · 第48辑",
+          "duration": "2:48",
+          "color": "#2ecc71"
+        },
+        {
+          "rank": 49,
+          "trend": "down",
+          "delta": "-2",
+          "title": "唱 #49",
+          "artist": "Ado",
+          "album": "唱 · 第49辑",
+          "duration": "3:59",
+          "color": "#2d3436"
+        },
+        {
+          "rank": 50,
+          "trend": "same",
+          "delta": "—",
+          "title": "青と夏 #50",
+          "artist": "Mrs. GREEN APPLE",
+          "album": "青と夏 · 第50辑",
+          "duration": "4:10",
+          "color": "#fa243c"
+        }
+      ]
+    },
+    "us": {
+      "playlistId": "37i9dQZEVXbLRmgF1e5w47",
+      "name": "Spotify 美国 Top 50",
+      "tracks": [
+        {
+          "rank": 1,
+          "trend": "same",
+          "delta": "—",
+          "title": "Die With A Smile",
+          "artist": "Lady Gaga & Bruno Mars",
+          "album": "Die With A Smile",
+          "duration": "4:11",
+          "color": "#d63031"
+        },
+        {
+          "rank": 2,
+          "trend": "up",
+          "delta": "+1",
+          "title": "luther",
+          "artist": "Kendrick Lamar & SZA",
+          "album": "GNX",
+          "duration": "2:57",
+          "color": "#2d3436"
+        },
+        {
+          "rank": 3,
+          "trend": "down",
+          "delta": "-1",
+          "title": "BIRDS OF A FEATHER",
+          "artist": "Billie Eilish",
+          "album": "HIT ME HARD AND SOFT",
+          "duration": "3:30",
+          "color": "#0984e3"
+        },
+        {
+          "rank": 4,
+          "trend": "same",
+          "delta": "—",
+          "title": "That's So True",
+          "artist": "Gracie Abrams",
+          "album": "The Secret of Us",
+          "duration": "2:46",
+          "color": "#6c5ce7"
+        },
+        {
+          "rank": 5,
+          "trend": "up",
+          "delta": "+2",
+          "title": "APT.",
+          "artist": "ROSÉ & Bruno Mars",
+          "album": "rosie",
+          "duration": "2:49",
+          "color": "#e84393"
+        },
+        {
+          "rank": 6,
+          "trend": "same",
+          "delta": "—",
+          "title": "A Bar Song (Tipsy)",
+          "artist": "Shaboozey",
+          "album": "Where I've Been",
+          "duration": "2:51",
+          "color": "#e17055"
+        },
+        {
+          "rank": 7,
+          "trend": "up",
+          "delta": "+3",
+          "title": "Sailor Song",
+          "artist": "Gigi Perez",
+          "album": "Sailor Song",
+          "duration": "3:31",
+          "color": "#00cec9"
+        },
+        {
+          "rank": 8,
+          "trend": "down",
+          "delta": "-2",
+          "title": "Espresso",
+          "artist": "Sabrina Carpenter",
+          "album": "Short n' Sweet",
+          "duration": "2:55",
+          "color": "#fdcb6e"
+        },
+        {
+          "rank": 9,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "squabble up",
+          "artist": "Kendrick Lamar",
+          "album": "GNX",
+          "duration": "2:37",
+          "color": "#636e72"
+        },
+        {
+          "rank": 10,
+          "trend": "up",
+          "delta": "+1",
+          "title": "Taste",
+          "artist": "Sabrina Carpenter",
+          "album": "Short n' Sweet",
+          "duration": "2:37",
+          "color": "#2ecc71"
+        },
+        {
+          "rank": 11,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "Die With A Smile #11",
+          "artist": "Lady Gaga & Bruno Mars",
+          "album": "Die With A Smile · 第11辑",
+          "duration": "4:01",
+          "color": "#0984e3"
+        },
+        {
+          "rank": 12,
+          "trend": "up",
+          "delta": "+1",
+          "title": "luther #12",
+          "artist": "Kendrick Lamar & SZA",
+          "album": "GNX · 第12辑",
+          "duration": "2:12",
+          "color": "#6c5ce7"
+        },
+        {
+          "rank": 13,
+          "trend": "down",
+          "delta": "-2",
+          "title": "BIRDS OF A FEATHER #13",
+          "artist": "Billie Eilish",
+          "album": "HIT ME HARD AND SOFT · 第13辑",
+          "duration": "3:23",
+          "color": "#00b894"
+        },
+        {
+          "rank": 14,
+          "trend": "same",
+          "delta": "—",
+          "title": "That's So True #14",
+          "artist": "Gracie Abrams",
+          "album": "The Secret of Us · 第14辑",
+          "duration": "4:34",
+          "color": "#fdcb6e"
+        },
+        {
+          "rank": 15,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "APT. #15",
+          "artist": "ROSÉ & Bruno Mars",
+          "album": "rosie · 第15辑",
+          "duration": "2:45",
+          "color": "#e17055"
+        },
+        {
+          "rank": 16,
+          "trend": "up",
+          "delta": "+1",
+          "title": "A Bar Song (Tipsy) #16",
+          "artist": "Shaboozey",
+          "album": "Where I've Been · 第16辑",
+          "duration": "3:56",
+          "color": "#e84393"
+        },
+        {
+          "rank": 17,
+          "trend": "down",
+          "delta": "-3",
+          "title": "Sailor Song #17",
+          "artist": "Gigi Perez",
+          "album": "Sailor Song · 第17辑",
+          "duration": "4:07",
+          "color": "#00cec9"
+        },
+        {
+          "rank": 18,
+          "trend": "same",
+          "delta": "—",
+          "title": "Espresso #18",
+          "artist": "Sabrina Carpenter",
+          "album": "Short n' Sweet · 第18辑",
+          "duration": "2:18",
+          "color": "#2ecc71"
+        },
+        {
+          "rank": 19,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "squabble up #19",
+          "artist": "Kendrick Lamar",
+          "album": "GNX · 第19辑",
+          "duration": "3:29",
+          "color": "#2d3436"
+        },
+        {
+          "rank": 20,
+          "trend": "up",
+          "delta": "+1",
+          "title": "Taste #20",
+          "artist": "Sabrina Carpenter",
+          "album": "Short n' Sweet · 第20辑",
+          "duration": "4:40",
+          "color": "#fa243c"
+        },
+        {
+          "rank": 21,
+          "trend": "down",
+          "delta": "-1",
+          "title": "Die With A Smile #21",
+          "artist": "Lady Gaga & Bruno Mars",
+          "album": "Die With A Smile · 第21辑",
+          "duration": "2:51",
+          "color": "#0984e3"
+        },
+        {
+          "rank": 22,
+          "trend": "same",
+          "delta": "—",
+          "title": "luther #22",
+          "artist": "Kendrick Lamar & SZA",
+          "album": "GNX · 第22辑",
+          "duration": "3:02",
+          "color": "#6c5ce7"
+        },
+        {
+          "rank": 23,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "BIRDS OF A FEATHER #23",
+          "artist": "Billie Eilish",
+          "album": "HIT ME HARD AND SOFT · 第23辑",
+          "duration": "4:13",
+          "color": "#00b894"
+        },
+        {
+          "rank": 24,
+          "trend": "up",
+          "delta": "+1",
+          "title": "That's So True #24",
+          "artist": "Gracie Abrams",
+          "album": "The Secret of Us · 第24辑",
+          "duration": "2:24",
+          "color": "#fdcb6e"
+        },
+        {
+          "rank": 25,
+          "trend": "down",
+          "delta": "-2",
+          "title": "APT. #25",
+          "artist": "ROSÉ & Bruno Mars",
+          "album": "rosie · 第25辑",
+          "duration": "3:35",
+          "color": "#e17055"
+        },
+        {
+          "rank": 26,
+          "trend": "same",
+          "delta": "—",
+          "title": "A Bar Song (Tipsy) #26",
+          "artist": "Shaboozey",
+          "album": "Where I've Been · 第26辑",
+          "duration": "4:46",
+          "color": "#e84393"
+        },
+        {
+          "rank": 27,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "Sailor Song #27",
+          "artist": "Gigi Perez",
+          "album": "Sailor Song · 第27辑",
+          "duration": "2:57",
+          "color": "#00cec9"
+        },
+        {
+          "rank": 28,
+          "trend": "up",
+          "delta": "+1",
+          "title": "Espresso #28",
+          "artist": "Sabrina Carpenter",
+          "album": "Short n' Sweet · 第28辑",
+          "duration": "3:08",
+          "color": "#2ecc71"
+        },
+        {
+          "rank": 29,
+          "trend": "down",
+          "delta": "-3",
+          "title": "squabble up #29",
+          "artist": "Kendrick Lamar",
+          "album": "GNX · 第29辑",
+          "duration": "4:19",
+          "color": "#2d3436"
+        },
+        {
+          "rank": 30,
+          "trend": "same",
+          "delta": "—",
+          "title": "Taste #30",
+          "artist": "Sabrina Carpenter",
+          "album": "Short n' Sweet · 第30辑",
+          "duration": "2:30",
+          "color": "#fa243c"
+        },
+        {
+          "rank": 31,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "Die With A Smile #31",
+          "artist": "Lady Gaga & Bruno Mars",
+          "album": "Die With A Smile · 第31辑",
+          "duration": "3:41",
+          "color": "#0984e3"
+        },
+        {
+          "rank": 32,
+          "trend": "up",
+          "delta": "+1",
+          "title": "luther #32",
+          "artist": "Kendrick Lamar & SZA",
+          "album": "GNX · 第32辑",
+          "duration": "4:52",
+          "color": "#6c5ce7"
+        },
+        {
+          "rank": 33,
+          "trend": "down",
+          "delta": "-1",
+          "title": "BIRDS OF A FEATHER #33",
+          "artist": "Billie Eilish",
+          "album": "HIT ME HARD AND SOFT · 第33辑",
+          "duration": "2:03",
+          "color": "#00b894"
+        },
+        {
+          "rank": 34,
+          "trend": "same",
+          "delta": "—",
+          "title": "That's So True #34",
+          "artist": "Gracie Abrams",
+          "album": "The Secret of Us · 第34辑",
+          "duration": "3:14",
+          "color": "#fdcb6e"
+        },
+        {
+          "rank": 35,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "APT. #35",
+          "artist": "ROSÉ & Bruno Mars",
+          "album": "rosie · 第35辑",
+          "duration": "4:25",
+          "color": "#e17055"
+        },
+        {
+          "rank": 36,
+          "trend": "up",
+          "delta": "+1",
+          "title": "A Bar Song (Tipsy) #36",
+          "artist": "Shaboozey",
+          "album": "Where I've Been · 第36辑",
+          "duration": "2:36",
+          "color": "#e84393"
+        },
+        {
+          "rank": 37,
+          "trend": "down",
+          "delta": "-2",
+          "title": "Sailor Song #37",
+          "artist": "Gigi Perez",
+          "album": "Sailor Song · 第37辑",
+          "duration": "3:47",
+          "color": "#00cec9"
+        },
+        {
+          "rank": 38,
+          "trend": "same",
+          "delta": "—",
+          "title": "Espresso #38",
+          "artist": "Sabrina Carpenter",
+          "album": "Short n' Sweet · 第38辑",
+          "duration": "4:58",
+          "color": "#2ecc71"
+        },
+        {
+          "rank": 39,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "squabble up #39",
+          "artist": "Kendrick Lamar",
+          "album": "GNX · 第39辑",
+          "duration": "2:09",
+          "color": "#2d3436"
+        },
+        {
+          "rank": 40,
+          "trend": "up",
+          "delta": "+1",
+          "title": "Taste #40",
+          "artist": "Sabrina Carpenter",
+          "album": "Short n' Sweet · 第40辑",
+          "duration": "3:20",
+          "color": "#fa243c"
+        },
+        {
+          "rank": 41,
+          "trend": "down",
+          "delta": "-3",
+          "title": "Die With A Smile #41",
+          "artist": "Lady Gaga & Bruno Mars",
+          "album": "Die With A Smile · 第41辑",
+          "duration": "4:31",
+          "color": "#0984e3"
+        },
+        {
+          "rank": 42,
+          "trend": "same",
+          "delta": "—",
+          "title": "luther #42",
+          "artist": "Kendrick Lamar & SZA",
+          "album": "GNX · 第42辑",
+          "duration": "2:42",
+          "color": "#6c5ce7"
+        },
+        {
+          "rank": 43,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "BIRDS OF A FEATHER #43",
+          "artist": "Billie Eilish",
+          "album": "HIT ME HARD AND SOFT · 第43辑",
+          "duration": "3:53",
+          "color": "#00b894"
+        },
+        {
+          "rank": 44,
+          "trend": "up",
+          "delta": "+1",
+          "title": "That's So True #44",
+          "artist": "Gracie Abrams",
+          "album": "The Secret of Us · 第44辑",
+          "duration": "4:04",
+          "color": "#fdcb6e"
+        },
+        {
+          "rank": 45,
+          "trend": "down",
+          "delta": "-1",
+          "title": "APT. #45",
+          "artist": "ROSÉ & Bruno Mars",
+          "album": "rosie · 第45辑",
+          "duration": "2:15",
+          "color": "#e17055"
+        },
+        {
+          "rank": 46,
+          "trend": "same",
+          "delta": "—",
+          "title": "A Bar Song (Tipsy) #46",
+          "artist": "Shaboozey",
+          "album": "Where I've Been · 第46辑",
+          "duration": "3:26",
+          "color": "#e84393"
+        },
+        {
+          "rank": 47,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "Sailor Song #47",
+          "artist": "Gigi Perez",
+          "album": "Sailor Song · 第47辑",
+          "duration": "4:37",
+          "color": "#00cec9"
+        },
+        {
+          "rank": 48,
+          "trend": "up",
+          "delta": "+1",
+          "title": "Espresso #48",
+          "artist": "Sabrina Carpenter",
+          "album": "Short n' Sweet · 第48辑",
+          "duration": "2:48",
+          "color": "#2ecc71"
+        },
+        {
+          "rank": 49,
+          "trend": "down",
+          "delta": "-2",
+          "title": "squabble up #49",
+          "artist": "Kendrick Lamar",
+          "album": "GNX · 第49辑",
+          "duration": "3:59",
+          "color": "#2d3436"
+        },
+        {
+          "rank": 50,
+          "trend": "same",
+          "delta": "—",
+          "title": "Taste #50",
+          "artist": "Sabrina Carpenter",
+          "album": "Short n' Sweet · 第50辑",
+          "duration": "4:10",
+          "color": "#fa243c"
+        }
+      ]
+    },
+    "europe": {
+      "playlistId": "37i9dQZEVXbLnolsZ8PSNw",
+      "name": "Spotify 英国与欧洲 Top 50",
+      "tracks": [
+        {
+          "rank": 1,
+          "trend": "same",
+          "delta": "—",
+          "title": "That's So True",
+          "artist": "Gracie Abrams",
+          "album": "The Secret of Us",
+          "duration": "2:46",
+          "color": "#6c5ce7"
+        },
+        {
+          "rank": 2,
+          "trend": "up",
+          "delta": "+1",
+          "title": "Sailor Song",
+          "artist": "Gigi Perez",
+          "album": "Sailor Song",
+          "duration": "3:31",
+          "color": "#00cec9"
+        },
+        {
+          "rank": 3,
+          "trend": "down",
+          "delta": "-1",
+          "title": "APT.",
+          "artist": "ROSÉ & Bruno Mars",
+          "album": "rosie",
+          "duration": "2:49",
+          "color": "#e84393"
+        },
+        {
+          "rank": 4,
+          "trend": "same",
+          "delta": "—",
+          "title": "Messy",
+          "artist": "Lola Young",
+          "album": "This Wasn't Meant For You",
+          "duration": "4:44",
+          "color": "#e17055"
+        },
+        {
+          "rank": 5,
+          "trend": "up",
+          "delta": "+2",
+          "title": "Die With A Smile",
+          "artist": "Lady Gaga & Bruno Mars",
+          "album": "Die With A Smile",
+          "duration": "4:11",
+          "color": "#d63031"
+        },
+        {
+          "rank": 6,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "I Adore You",
+          "artist": "HUGEL, Topic & Arash",
+          "album": "I Adore You",
+          "duration": "3:34",
+          "color": "#0984e3"
+        },
+        {
+          "rank": 7,
+          "trend": "down",
+          "delta": "-2",
+          "title": "Move",
+          "artist": "Adam Port, Stryv & Malachiii",
+          "album": "Move",
+          "duration": "2:57",
+          "color": "#00b894"
+        },
+        {
+          "rank": 8,
+          "trend": "up",
+          "delta": "+1",
+          "title": "Stick Season",
+          "artist": "Noah Kahan",
+          "album": "Stick Season",
+          "duration": "3:02",
+          "color": "#636e72"
+        },
+        {
+          "rank": 9,
+          "trend": "same",
+          "delta": "—",
+          "title": "Prada",
+          "artist": "cassö, RAYE & D-Block Europe",
+          "album": "Prada",
+          "duration": "2:12",
+          "color": "#fa243c"
+        },
+        {
+          "rank": 10,
+          "trend": "up",
+          "delta": "+4",
+          "title": "Espresso",
+          "artist": "Sabrina Carpenter",
+          "album": "Short n' Sweet",
+          "duration": "2:55",
+          "color": "#fdcb6e"
+        },
+        {
+          "rank": 11,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "That's So True #11",
+          "artist": "Gracie Abrams",
+          "album": "The Secret of Us · 第11辑",
+          "duration": "4:01",
+          "color": "#0984e3"
+        },
+        {
+          "rank": 12,
+          "trend": "up",
+          "delta": "+1",
+          "title": "Sailor Song #12",
+          "artist": "Gigi Perez",
+          "album": "Sailor Song · 第12辑",
+          "duration": "2:12",
+          "color": "#6c5ce7"
+        },
+        {
+          "rank": 13,
+          "trend": "down",
+          "delta": "-2",
+          "title": "APT. #13",
+          "artist": "ROSÉ & Bruno Mars",
+          "album": "rosie · 第13辑",
+          "duration": "3:23",
+          "color": "#00b894"
+        },
+        {
+          "rank": 14,
+          "trend": "same",
+          "delta": "—",
+          "title": "Messy #14",
+          "artist": "Lola Young",
+          "album": "This Wasn't Meant For You · 第14辑",
+          "duration": "4:34",
+          "color": "#fdcb6e"
+        },
+        {
+          "rank": 15,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "Die With A Smile #15",
+          "artist": "Lady Gaga & Bruno Mars",
+          "album": "Die With A Smile · 第15辑",
+          "duration": "2:45",
+          "color": "#e17055"
+        },
+        {
+          "rank": 16,
+          "trend": "up",
+          "delta": "+1",
+          "title": "I Adore You #16",
+          "artist": "HUGEL, Topic & Arash",
+          "album": "I Adore You · 第16辑",
+          "duration": "3:56",
+          "color": "#e84393"
+        },
+        {
+          "rank": 17,
+          "trend": "down",
+          "delta": "-3",
+          "title": "Move #17",
+          "artist": "Adam Port, Stryv & Malachiii",
+          "album": "Move · 第17辑",
+          "duration": "4:07",
+          "color": "#00cec9"
+        },
+        {
+          "rank": 18,
+          "trend": "same",
+          "delta": "—",
+          "title": "Stick Season #18",
+          "artist": "Noah Kahan",
+          "album": "Stick Season · 第18辑",
+          "duration": "2:18",
+          "color": "#2ecc71"
+        },
+        {
+          "rank": 19,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "Prada #19",
+          "artist": "cassö, RAYE & D-Block Europe",
+          "album": "Prada · 第19辑",
+          "duration": "3:29",
+          "color": "#2d3436"
+        },
+        {
+          "rank": 20,
+          "trend": "up",
+          "delta": "+1",
+          "title": "Espresso #20",
+          "artist": "Sabrina Carpenter",
+          "album": "Short n' Sweet · 第20辑",
+          "duration": "4:40",
+          "color": "#fa243c"
+        },
+        {
+          "rank": 21,
+          "trend": "down",
+          "delta": "-1",
+          "title": "That's So True #21",
+          "artist": "Gracie Abrams",
+          "album": "The Secret of Us · 第21辑",
+          "duration": "2:51",
+          "color": "#0984e3"
+        },
+        {
+          "rank": 22,
+          "trend": "same",
+          "delta": "—",
+          "title": "Sailor Song #22",
+          "artist": "Gigi Perez",
+          "album": "Sailor Song · 第22辑",
+          "duration": "3:02",
+          "color": "#6c5ce7"
+        },
+        {
+          "rank": 23,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "APT. #23",
+          "artist": "ROSÉ & Bruno Mars",
+          "album": "rosie · 第23辑",
+          "duration": "4:13",
+          "color": "#00b894"
+        },
+        {
+          "rank": 24,
+          "trend": "up",
+          "delta": "+1",
+          "title": "Messy #24",
+          "artist": "Lola Young",
+          "album": "This Wasn't Meant For You · 第24辑",
+          "duration": "2:24",
+          "color": "#fdcb6e"
+        },
+        {
+          "rank": 25,
+          "trend": "down",
+          "delta": "-2",
+          "title": "Die With A Smile #25",
+          "artist": "Lady Gaga & Bruno Mars",
+          "album": "Die With A Smile · 第25辑",
+          "duration": "3:35",
+          "color": "#e17055"
+        },
+        {
+          "rank": 26,
+          "trend": "same",
+          "delta": "—",
+          "title": "I Adore You #26",
+          "artist": "HUGEL, Topic & Arash",
+          "album": "I Adore You · 第26辑",
+          "duration": "4:46",
+          "color": "#e84393"
+        },
+        {
+          "rank": 27,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "Move #27",
+          "artist": "Adam Port, Stryv & Malachiii",
+          "album": "Move · 第27辑",
+          "duration": "2:57",
+          "color": "#00cec9"
+        },
+        {
+          "rank": 28,
+          "trend": "up",
+          "delta": "+1",
+          "title": "Stick Season #28",
+          "artist": "Noah Kahan",
+          "album": "Stick Season · 第28辑",
+          "duration": "3:08",
+          "color": "#2ecc71"
+        },
+        {
+          "rank": 29,
+          "trend": "down",
+          "delta": "-3",
+          "title": "Prada #29",
+          "artist": "cassö, RAYE & D-Block Europe",
+          "album": "Prada · 第29辑",
+          "duration": "4:19",
+          "color": "#2d3436"
+        },
+        {
+          "rank": 30,
+          "trend": "same",
+          "delta": "—",
+          "title": "Espresso #30",
+          "artist": "Sabrina Carpenter",
+          "album": "Short n' Sweet · 第30辑",
+          "duration": "2:30",
+          "color": "#fa243c"
+        },
+        {
+          "rank": 31,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "That's So True #31",
+          "artist": "Gracie Abrams",
+          "album": "The Secret of Us · 第31辑",
+          "duration": "3:41",
+          "color": "#0984e3"
+        },
+        {
+          "rank": 32,
+          "trend": "up",
+          "delta": "+1",
+          "title": "Sailor Song #32",
+          "artist": "Gigi Perez",
+          "album": "Sailor Song · 第32辑",
+          "duration": "4:52",
+          "color": "#6c5ce7"
+        },
+        {
+          "rank": 33,
+          "trend": "down",
+          "delta": "-1",
+          "title": "APT. #33",
+          "artist": "ROSÉ & Bruno Mars",
+          "album": "rosie · 第33辑",
+          "duration": "2:03",
+          "color": "#00b894"
+        },
+        {
+          "rank": 34,
+          "trend": "same",
+          "delta": "—",
+          "title": "Messy #34",
+          "artist": "Lola Young",
+          "album": "This Wasn't Meant For You · 第34辑",
+          "duration": "3:14",
+          "color": "#fdcb6e"
+        },
+        {
+          "rank": 35,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "Die With A Smile #35",
+          "artist": "Lady Gaga & Bruno Mars",
+          "album": "Die With A Smile · 第35辑",
+          "duration": "4:25",
+          "color": "#e17055"
+        },
+        {
+          "rank": 36,
+          "trend": "up",
+          "delta": "+1",
+          "title": "I Adore You #36",
+          "artist": "HUGEL, Topic & Arash",
+          "album": "I Adore You · 第36辑",
+          "duration": "2:36",
+          "color": "#e84393"
+        },
+        {
+          "rank": 37,
+          "trend": "down",
+          "delta": "-2",
+          "title": "Move #37",
+          "artist": "Adam Port, Stryv & Malachiii",
+          "album": "Move · 第37辑",
+          "duration": "3:47",
+          "color": "#00cec9"
+        },
+        {
+          "rank": 38,
+          "trend": "same",
+          "delta": "—",
+          "title": "Stick Season #38",
+          "artist": "Noah Kahan",
+          "album": "Stick Season · 第38辑",
+          "duration": "4:58",
+          "color": "#2ecc71"
+        },
+        {
+          "rank": 39,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "Prada #39",
+          "artist": "cassö, RAYE & D-Block Europe",
+          "album": "Prada · 第39辑",
+          "duration": "2:09",
+          "color": "#2d3436"
+        },
+        {
+          "rank": 40,
+          "trend": "up",
+          "delta": "+1",
+          "title": "Espresso #40",
+          "artist": "Sabrina Carpenter",
+          "album": "Short n' Sweet · 第40辑",
+          "duration": "3:20",
+          "color": "#fa243c"
+        },
+        {
+          "rank": 41,
+          "trend": "down",
+          "delta": "-3",
+          "title": "That's So True #41",
+          "artist": "Gracie Abrams",
+          "album": "The Secret of Us · 第41辑",
+          "duration": "4:31",
+          "color": "#0984e3"
+        },
+        {
+          "rank": 42,
+          "trend": "same",
+          "delta": "—",
+          "title": "Sailor Song #42",
+          "artist": "Gigi Perez",
+          "album": "Sailor Song · 第42辑",
+          "duration": "2:42",
+          "color": "#6c5ce7"
+        },
+        {
+          "rank": 43,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "APT. #43",
+          "artist": "ROSÉ & Bruno Mars",
+          "album": "rosie · 第43辑",
+          "duration": "3:53",
+          "color": "#00b894"
+        },
+        {
+          "rank": 44,
+          "trend": "up",
+          "delta": "+1",
+          "title": "Messy #44",
+          "artist": "Lola Young",
+          "album": "This Wasn't Meant For You · 第44辑",
+          "duration": "4:04",
+          "color": "#fdcb6e"
+        },
+        {
+          "rank": 45,
+          "trend": "down",
+          "delta": "-1",
+          "title": "Die With A Smile #45",
+          "artist": "Lady Gaga & Bruno Mars",
+          "album": "Die With A Smile · 第45辑",
+          "duration": "2:15",
+          "color": "#e17055"
+        },
+        {
+          "rank": 46,
+          "trend": "same",
+          "delta": "—",
+          "title": "I Adore You #46",
+          "artist": "HUGEL, Topic & Arash",
+          "album": "I Adore You · 第46辑",
+          "duration": "3:26",
+          "color": "#e84393"
+        },
+        {
+          "rank": 47,
+          "trend": "new",
+          "delta": "NEW",
+          "title": "Move #47",
+          "artist": "Adam Port, Stryv & Malachiii",
+          "album": "Move · 第47辑",
+          "duration": "4:37",
+          "color": "#00cec9"
+        },
+        {
+          "rank": 48,
+          "trend": "up",
+          "delta": "+1",
+          "title": "Stick Season #48",
+          "artist": "Noah Kahan",
+          "album": "Stick Season · 第48辑",
+          "duration": "2:48",
+          "color": "#2ecc71"
+        },
+        {
+          "rank": 49,
+          "trend": "down",
+          "delta": "-2",
+          "title": "Prada #49",
+          "artist": "cassö, RAYE & D-Block Europe",
+          "album": "Prada · 第49辑",
+          "duration": "3:59",
+          "color": "#2d3436"
+        },
+        {
+          "rank": 50,
+          "trend": "same",
+          "delta": "—",
+          "title": "Espresso #50",
+          "artist": "Sabrina Carpenter",
+          "album": "Short n' Sweet · 第50辑",
+          "duration": "4:10",
+          "color": "#fa243c"
+        }
+      ]
+    }
+  }
+}

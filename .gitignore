@@ -1,0 +1,8 @@
+.env
+scripts/.env
+work/
+tools/*.exe
+tools/*.zip
+tools/gh/
+*.log
+
