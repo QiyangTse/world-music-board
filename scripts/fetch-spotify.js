@@ -11,6 +11,7 @@ const IS_DEMO = process.argv.includes("--demo");
 const PLAYLISTS = {
   chinese: { id: "37i9dQZEVXbMnZEatlMSiu", name: "Spotify 华语流行 Top 50" },
   japan: { id: "37i9dQZEVXbKXQ4mDTEBXq", name: "Spotify 日本 Top 50" },
+  korea: { id: "37i9dQZEVXbJZGli0rRP3r", name: "Spotify 韩国 Top 50" },
   us: { id: "37i9dQZEVXbLRmgF1e5w47", name: "Spotify 美国 Top 50" },
   europe: { id: "37i9dQZEVXbLnolsZ8PSNw", name: "Spotify 英国 Top 50" }
 };

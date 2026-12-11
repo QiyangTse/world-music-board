@@ -1,4 +1,4 @@
-const CACHE = "music-charts-v5";
+const CACHE = "music-charts-v6";
 const SHELL = ["./music-charts-mobile.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", event => {

@@ -1,6 +1,7 @@
 const REGIONS = [
   { id: "chinese", name: "华语地区", flag: "🇨🇳", desc: "港台与内地流行音乐风向标" },
   { id: "japan", name: "日本", flag: "🇯🇵", desc: "J-Pop、ACG 与流媒体实时热度" },
+  { id: "korea", name: "韩国", flag: "🇰🇷", desc: "K-Pop、OST 与韩国主流音源热度" },
   { id: "us", name: "美国", flag: "🇺🇸", desc: "全球流行音乐与公告牌权威榜单" },
   { id: "europe", name: "欧洲", flag: "🇪🇺", desc: "英国官方榜与欧洲大陆流行综合热度" }
 ];
@@ -183,6 +184,82 @@ const BASE_SEEDS = {
     }
   }
 };
+
+BASE_SEEDS.korea = {
+  apple: {
+    name: "Apple Music 韩国 Top 100",
+    desc: "Apple Music 韩国区当前播放热度最高的热门单曲快照。",
+    gradient: "linear-gradient(135deg, #ff2d55, #5856d6)",
+    officialUrl: "https://music.apple.com/kr/charts",
+    tracks: [
+      { rank: 1, trend: "same", delta: "—", title: "체포하겠어", artist: "ILLIT", album: "BREAK EVEN - EP", duration: "3:02", color: "#e84393" },
+      { rank: 2, trend: "up", delta: "+1", title: "Love is Blind", artist: "CODE KUNST & Jung Kook", album: "Prankstar", duration: "3:18", color: "#0984e3" },
+      { rank: 3, trend: "down", delta: "-1", title: "NEON", artist: "A2O & A2O LITE", album: "NEON - Single", duration: "3:28", color: "#6c5ce7" },
+      { rank: 4, trend: "up", delta: "+2", title: "Love Options", artist: "BESTie", album: "Mini Album Repackage", duration: "3:12", color: "#e17055" },
+      { rank: 5, trend: "new", delta: "NEW", title: "NO FUCKERY (feat. Young B & ARAHEUN)", artist: "Sik-K & Lil Moshpit", album: "ANTIHERO", duration: "4:40", color: "#2d3436" },
+      { rank: 6, trend: "same", delta: "—", title: "꿈꾸던 어른이 되었나요?", artist: "머무르", album: "The Adult I Dreamed Of - Single", duration: "3:27", color: "#00b894" },
+      { rank: 7, trend: "up", delta: "+3", title: "KISS N TELL", artist: "aespa", album: "KISS N TELL - EP", duration: "2:46", color: "#fa243c" },
+      { rank: 8, trend: "down", delta: "-2", title: "With", artist: "RESCENE", album: "PULSE - EP", duration: "3:11", color: "#00cec9" },
+      { rank: 9, trend: "same", delta: "—", title: "REDRED", artist: "CORTIS", album: "GREENGREEN - EP", duration: "2:43", color: "#fdcb6e" },
+      { rank: 10, trend: "up", delta: "+1", title: "백화요란 (Inside Out)", artist: "RESCENE", album: "PULSE - EP", duration: "3:31", color: "#636e72" }
+    ]
+  },
+  spotify: {
+    name: "Spotify 韩国 Top 50",
+    desc: "Spotify 韩国区当前每日播放量最高的热门单曲快照。",
+    gradient: "linear-gradient(135deg, #1db954, #0f766e)",
+    officialUrl: "https://open.spotify.com/search/Top%2050%20South%20Korea",
+    tracks: [
+      { rank: 1, trend: "same", delta: "—", title: "체포하겠어", artist: "ILLIT", album: "BREAK EVEN - EP", duration: "3:02", color: "#e84393" },
+      { rank: 2, trend: "same", delta: "—", title: "The Adult I Dreamed Of", artist: "MEOMURU", album: "The Adult I Dreamed Of - Single", duration: "3:27", color: "#00b894" },
+      { rank: 3, trend: "same", delta: "—", title: "Love Options", artist: "BESTie", album: "Love Options - Single", duration: "3:14", color: "#e17055" },
+      { rank: 4, trend: "same", delta: "—", title: "NEON", artist: "A2O & A2O LITE", album: "NEON - Single", duration: "3:28", color: "#6c5ce7" },
+      { rank: 5, trend: "same", delta: "—", title: "Love is Blind (Feat. Jung Kook of BTS)", artist: "CODE KUNST", album: "Prankstar", duration: "3:18", color: "#0984e3" },
+      { rank: 6, trend: "same", delta: "—", title: "With", artist: "RESCENE", album: "PULSE - EP", duration: "3:11", color: "#00cec9" },
+      { rank: 7, trend: "up", delta: "+1", title: "Who", artist: "Jimin", album: "MUSE", duration: "2:51", color: "#d63031" },
+      { rank: 8, trend: "down", delta: "-1", title: "REDRED", artist: "CORTIS", album: "GREENGREEN - EP", duration: "2:43", color: "#fdcb6e" },
+      { rank: 9, trend: "same", delta: "—", title: "LOVE ATTACK", artist: "RESCENE", album: "SCENEDROME - EP", duration: "3:02", color: "#fd79a8" },
+      { rank: 10, trend: "same", delta: "—", title: "Inside Out", artist: "RESCENE", album: "PULSE - EP", duration: "3:31", color: "#636e72" }
+    ]
+  },
+  official: {
+    name: "Circle Chart 韩国数字综合榜",
+    desc: "按 Circle Chart 数字音源与流媒体统计口径整理的韩国公信榜参考快照。",
+    gradient: "linear-gradient(135deg, #111827, #7c3aed)",
+    officialUrl: "https://circlechart.kr/page_chart/onoff.circle",
+    tracks: [
+      { rank: 1, trend: "up", delta: "+1", title: "꿈꾸던 어른이 되었나요?", artist: "머무르", album: "The Adult I Dreamed Of - Single", duration: "3:27", color: "#00b894" },
+      { rank: 2, trend: "down", delta: "-1", title: "연애의 조건 (Love Options)", artist: "BESTie", album: "연애의 조건", duration: "3:14", color: "#e17055" },
+      { rank: 3, trend: "same", delta: "—", title: "체포하겠어", artist: "ILLIT", album: "BREAK EVEN - EP", duration: "3:02", color: "#e84393" },
+      { rank: 4, trend: "up", delta: "+2", title: "NEON", artist: "A2O & A2O LITE", album: "NEON - Single", duration: "3:28", color: "#6c5ce7" },
+      { rank: 5, trend: "same", delta: "—", title: "With", artist: "RESCENE", album: "PULSE - EP", duration: "3:11", color: "#00cec9" },
+      { rank: 6, trend: "new", delta: "NEW", title: "LOVE ATTACK", artist: "RESCENE", album: "SCENEDROME - EP", duration: "3:02", color: "#fd79a8" },
+      { rank: 7, trend: "down", delta: "-2", title: "Love is Blind", artist: "CODE KUNST & Jung Kook", album: "Prankstar", duration: "3:18", color: "#0984e3" },
+      { rank: 8, trend: "up", delta: "+1", title: "백화요란 (Inside Out)", artist: "RESCENE", album: "PULSE - EP", duration: "3:31", color: "#636e72" },
+      { rank: 9, trend: "new", delta: "NEW", title: "Who", artist: "Jimin", album: "MUSE", duration: "2:51", color: "#d63031" },
+      { rank: 10, trend: "same", delta: "—", title: "Deja Vu", artist: "RESCENE", album: "Dearest - Single", duration: "3:04", color: "#fdcb6e" }
+    ]
+  },
+  local: {
+    name: "Melon 实时榜 Top 100",
+    desc: "韩国主流音源平台 Melon 当前综合收听热度前十快照。",
+    gradient: "linear-gradient(135deg, #00cd3c, #007aff)",
+    officialUrl: "https://www.melon.com/chart/index.htm",
+    tracks: [
+      { rank: 1, trend: "same", delta: "—", title: "꿈꾸던 어른이 되었나요?", artist: "머무르", album: "꿈꾸던 어른이 되었나요?", duration: "3:27", color: "#00b894" },
+      { rank: 2, trend: "up", delta: "+1", title: "연애의 조건 (Love Options)", artist: "BESTie", album: "연애의 조건", duration: "3:14", color: "#e17055" },
+      { rank: 3, trend: "down", delta: "-1", title: "체포하겠어", artist: "ILLIT", album: "BREAK EVEN", duration: "3:02", color: "#e84393" },
+      { rank: 4, trend: "up", delta: "+2", title: "NEON", artist: "A2O & A2O LITE", album: "NEON", duration: "3:28", color: "#6c5ce7" },
+      { rank: 5, trend: "same", delta: "—", title: "With", artist: "RESCENE", album: "PULSE", duration: "3:11", color: "#00cec9" },
+      { rank: 6, trend: "up", delta: "+1", title: "LOVE ATTACK", artist: "RESCENE", album: "SCENEDROME", duration: "3:02", color: "#fd79a8" },
+      { rank: 7, trend: "new", delta: "NEW", title: "퇴사할게여 (Narr. 기안84)", artist: "SOYEON", album: "끝내주는 인생", duration: "3:32", color: "#fdcb6e" },
+      { rank: 8, trend: "up", delta: "+3", title: "생각을 멈추다 보면", artist: "Choi Yu Ree", album: "생각을 멈추다 보면", duration: "3:16", color: "#0984e3" },
+      { rank: 9, trend: "down", delta: "-2", title: "백화요란 (Inside Out)", artist: "RESCENE", album: "PULSE", duration: "3:31", color: "#636e72" },
+      { rank: 10, trend: "same", delta: "—", title: "Deja Vu", artist: "RESCENE", album: "Dearest", duration: "3:04", color: "#fa243c" }
+    ]
+  }
+};
+
 BASE_SEEDS.us = {
   apple: {
     name: "Apple Music 美国 Top 100",
@@ -555,6 +632,7 @@ function renderSlides() {
           const amSearch = `https://music.apple.com/search?term=${encodeURIComponent(t.title + " " + t.artist)}`;
           const spSearch = `https://open.spotify.com/search/${encodeURIComponent(t.title + " " + t.artist)}`;
           const qqSearch = `https://y.qq.com/n/ryqq/search?w=${encodeURIComponent(t.title + " " + t.artist)}`;
+          const melonSearch = `https://www.melon.com/search/total/index.htm?q=${encodeURIComponent(t.title + " " + t.artist)}`;
           const previewKey = `${reg.id}-${state.currentTab}-${t.rank}`;
           const isPreviewActive = state.previewKey === previewKey;
           const unavailable = state.previewUnavailable.has(previewKey);
@@ -592,6 +670,7 @@ function renderSlides() {
                 <a class="link-chip" href="${amSearch}" target="_blank" rel="noopener" onclick="event.stopPropagation()" title="跳转 Apple Music 播放完整歌曲">Apple Music 完整版 ↗</a>
                 <a class="link-chip" href="${spSearch}" target="_blank" rel="noopener" onclick="event.stopPropagation()" title="跳转 Spotify 播放完整歌曲">Spotify 完整版 ↗</a>
                 ${reg.id === "chinese" ? `<a class="link-chip" href="${qqSearch}" target="_blank" rel="noopener" onclick="event.stopPropagation()" title="跳转 QQ音乐 播放完整歌曲">QQ音乐 完整版 ↗</a>` : ""}
+                ${reg.id === "korea" ? `<a class="link-chip" href="${melonSearch}" target="_blank" rel="noopener" onclick="event.stopPropagation()" title="跳转 Melon 播放完整歌曲">Melon 完整版 ↗</a>` : ""}
               </div>
             </div>
           `;
@@ -736,32 +815,44 @@ function syncPreviewUi() {
   playBtn.textContent = state.previewStatus === "playing" ? "❚❚" : "▶";
 }
 
+function artistTokens(artist) {
+  return artist.toLowerCase().split(/[&,()/]/).map(token => token.trim()).filter(token => token.length > 1);
+}
+
+function trackMatchesArtist(item, artist) {
+  const resultArtist = (item.artistName || "").toLowerCase();
+  return artistTokens(artist).some(token => resultArtist.includes(token));
+}
+
 async function resolvePreviewUrl(track, regionId) {
   const stores = regionId === "chinese" ? ["hk", "tw", "us"]
     : regionId === "japan" ? ["jp", "us"]
+    : regionId === "korea" ? ["us", "kr"]
     : regionId === "europe" ? ["gb", "us"]
     : ["us"];
-  const firstArtist = track.artist.toLowerCase().split(/[&,/]/)[0].trim();
+  const queries = [...new Set([`${track.title} ${track.artist}`, track.title, track.artist].filter(Boolean))];
 
   for (const store of stores) {
-    const cacheKey = `${store}|${track.title}|${track.artist}`;
-    if (previewUrlCache.has(cacheKey)) {
-      const cached = previewUrlCache.get(cacheKey);
-      if (cached) return cached;
-      continue;
-    }
-    try {
-      const term = encodeURIComponent(`${track.title} ${track.artist}`);
-      const response = await fetch(`https://itunes.apple.com/search?term=${term}&media=music&entity=song&limit=8&country=${store}`, { cache: "force-cache" });
-      if (!response.ok) { previewUrlCache.set(cacheKey, ""); continue; }
-      const payload = await response.json();
-      const results = (payload.results || []).filter(item => item.previewUrl);
-      const match = results.find(item => (item.artistName || "").toLowerCase().includes(firstArtist)) || results[0];
-      const url = match?.previewUrl || "";
-      previewUrlCache.set(cacheKey, url);
-      if (url) return url;
-    } catch {
-      previewUrlCache.set(cacheKey, "");
+    for (const query of queries) {
+      const cacheKey = `${store}|${query}`;
+      if (previewUrlCache.has(cacheKey)) {
+        const cached = previewUrlCache.get(cacheKey);
+        if (cached) return cached;
+        continue;
+      }
+      try {
+        const term = encodeURIComponent(query);
+        const response = await fetch(`https://itunes.apple.com/search?term=${term}&media=music&entity=song&limit=8&country=${store}`, { cache: "force-cache" });
+        if (!response.ok) { previewUrlCache.set(cacheKey, ""); continue; }
+        const payload = await response.json();
+        const results = (payload.results || []).filter(item => item.previewUrl);
+        const match = results.find(item => trackMatchesArtist(item, track.artist)) || results[0];
+        const url = match?.previewUrl || "";
+        previewUrlCache.set(cacheKey, url);
+        if (url) return url;
+      } catch {
+        previewUrlCache.set(cacheKey, "");
+      }
     }
   }
   return "";
